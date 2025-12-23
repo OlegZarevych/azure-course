@@ -1,0 +1,8 @@
+# How to check cloud-init
+
+Logs:
+/var/log/cloud-init.log
+/var/log/cloud-init-output.log
+
+Command:
+sudo cloud-init status --long
